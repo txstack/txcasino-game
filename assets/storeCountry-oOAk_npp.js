@@ -1,0 +1,1 @@
+import{a as r}from"./index-C0I8aRsN.js";const n=r("StoreCountry"),s=1e4;async function u(){const o=new Promise(e=>setTimeout(e,s)),t=(await Promise.race([n.get(),o]))?.country?.toUpperCase();return t&&/^[A-Z]{2}$/.test(t)?t:void 0}export{u as getStoreCountry};
